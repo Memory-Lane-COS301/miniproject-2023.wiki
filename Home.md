@@ -1,0 +1,1 @@
+# COS 301 - Mini Project (Group 7)
