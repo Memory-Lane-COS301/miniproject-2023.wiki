@@ -22,3 +22,25 @@ After discussing the details, the back-end team go an create the JSON data model
 }
 ```
 Now both teams will discuss this JSON data to confirm if this is what the front-end team wanted. If it's not, they discuss the changes to be made, else the front-end team can go and use this data to populate the page's contents.
+
+<hr>
+
+# JSON Data Response Objects
+*Pages:*
+- `User profile`
+
+## Viewing a user's profile
+The returned JSON object should contain the following:
+* friends `- the number of friends for the viewed user`
+* username `- the viewed user's username`
+* profileImg `- the link to the viewed user's profile photo`
+* memories `- an object array of the viewed user's memories`
+    - title
+    - description
+    - timePosted `- the exact time when the user posted the memory in the following format: YYYY-MM-DD'T'hh:mm:ss.sssXXX where the XXX represents the timezone e.g. Z for GMT/UTC or it could be ±hh:mm`<br>
+    **For example:** `2023-03-18T10:30:00.000-07:00 = 18 March 2023 at 10:30:00 AM (GMT -7)`
+    - imgUrl `- a link to the memory's background image`
+    - comments `- an object array of all the comments for a specific memory`
+         - username `- the username of the user who commented`
+         - profileImg `- the link to the viewed user's profile photo`
+         - comment `- the comment that the user made`
