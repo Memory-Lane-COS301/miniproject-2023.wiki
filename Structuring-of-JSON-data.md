@@ -27,7 +27,7 @@ Now both teams will discuss this JSON data to confirm if this is what the front-
 
 # JSON Data Response Objects
 *Pages:*
-- `User profile`
+- [`User profile`](https://github.com/ShashinGounden/miniproject-2023/wiki/Structuring-of-JSON-data#viewing-a-users-profile)
 
 ## Viewing a user's profile
 The returned JSON object should contain the following:
