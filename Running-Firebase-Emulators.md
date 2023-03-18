@@ -50,19 +50,7 @@ cd path/to/project
 yarn
 ```
 
-3. Login to Firebase
-
-This step is essential to utilize the Firebase Command Line Interface (CLI) tools.
-```sh
-firebase login
-```
-
-4. Set Firebase configuration
-```sh
-firebase use development
-```
-
-5. Run the app stack
+3. Run the app stack
 
 The commands below will launch the Firebase emulators in demo mode. No actual Firebase 
 resources will be used. If the application attempts to interact with a Firebase resource,
@@ -73,6 +61,6 @@ emulators. This workflow is still in development and is likely to be revised in 
 Run the following commands in separate terminals:
 ```sh
 yarn start:api:dev
-firebase emulators:start --project=demo-project --only auth,firestore,functions,hosting
+firebase emulators:start --project=demo-project
 yarn start:app:dev
 ```
