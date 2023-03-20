@@ -27,7 +27,8 @@ Now both teams will discuss this JSON data to confirm if this is what the front-
 
 # JSON Data Response Objects
 *Pages:*
-- [`User profile`](https://github.com/ShashinGounden/miniproject-2023/wiki/Structuring-of-JSON-data#viewing-a-users-profile)
+- [`Other Users' profile`](https://github.com/ShashinGounden/miniproject-2023/wiki/Structuring-of-JSON-data#viewing-a-users-profile)
+- [`Your Profile`](https://github.com/ShashinGounden/miniproject-2023/wiki/Structuring-of-JSON-data#viewing-a-users-profile)
 
 ## Viewing a user's profile
 The returned JSON object should contain the following:
@@ -42,5 +43,31 @@ The returned JSON object should contain the following:
     - imgUrl `- a link to the memory's background image`
     - comments `- an object array of all the comments for a specific memory`
          - username `- the username of the user who commented`
-         - profileImg `- the link to the viewed user's profile photo`
+         - profileImageUrl `- the link to the viewed user's profile photo`
          - comment `- the comment that the user made`
+
+## Viewing your profile
+The returned JSON object should contain the following: (Note these properties follow the same description as above with extras to new properties)
+* friends
+* username
+* profileImageUrl
+* accountTime `- this will be used to display the current life time of your account.
+* active memories
+    - title
+    - description
+    - timePosted
+    - imageUrl
+    - comments
+         - username
+         - profileImageUrl
+         - comment
+* dead memories `- these memories will only be used in the "Revive Memory" modal
+    - title
+    - description
+    - timePosted
+    - imageUrl
+    - comments
+         - username
+         - profileImageUrl
+         - comment
+    - selected `- this property will be used to add color to the memory that is currrently selected in the "Revive Memory" modal and to know which memory to revive once you click the "Revive" button.
