@@ -6,4 +6,6 @@ Next to the Test there will be a red cross. When the red cross is clicked it wil
 ## Linter
 When pushing, pulling or merging with either Dev or main your code will have to pass the linter test.
 The linter will check the syntax and standard of your code (doesn't check if the code breaks anything).\
-**It will fail for not having an empty line at the end or whitespaces at the end of the line**
+**It will fail for not having an empty line at the end or whitespaces at the end of the line**\
+When committing to 'dev' there are files implemented which will automatically perform 'Prettier' on your code, which will remove any of the above issues.\
+However when pulling into dev these files won't be implemented and your code may fail due to the above issues. Therefore you will need to run prettier on your code before opening the pull request.
