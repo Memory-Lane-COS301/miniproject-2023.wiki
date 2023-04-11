@@ -13,20 +13,20 @@ yarn lint relative/path/to/modified/fileOrFolder
 yarn lint relative/path/to/modified/file
 ```
 
-#Additional info
+# Additional info
 1. Eslint supports linting an entire folder, meaing you can lint an entire foler, if you paste it's relative path
 2. Use Git status to check all the files you have modified and ensure that they have been linted
 
-#Currently Set-up rules:
+# Currently Set-up rules:
 * Maximum length per line of code is set at 120 chars, excluding urls
 ```JSON
    "max-len":["error",{"code":120,"ignoreUrls":true}]
   ```
-*No spacing before a semi colon, spacing after it
+* No spacing before a semi colon, spacing after it
 ```JSON
    "semi-spacing": ["error", {"before": false, "after": true}]
   ```
-*Commas that do not seperate elements are't allowed
+* Commas that do not seperate elements are't allowed
   ```JSON
     "comma-dangle":"error"
   ```
@@ -38,5 +38,5 @@ yarn lint relative/path/to/modified/file
         }]
   ```
         
-#Important
-*There are many more rules applied than the ones listed above since we are extending from other standard rules
+# Important
+* There are many more rules applied than the ones listed above since we are extending from other standard rules
