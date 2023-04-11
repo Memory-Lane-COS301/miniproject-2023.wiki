@@ -50,24 +50,43 @@ The returned JSON object should contain the following:
 The returned JSON object should contain the following: (Note these properties follow the same description as above with extras to new properties)
 * friends
 * username
-* profileImageUrl
+* profileImgUrl
 * accountTime `- this will be used to display the current life time of your account.
 * active memories
     - title
     - description
     - timePosted
-    - imageUrl
+    - imgUrl
     - comments
          - username
-         - profileImageUrl
+         - profileImgUrl
          - comment
 * dead memories `- these memories will only be used in the "Revive Memory" modal
     - title
     - description
     - timePosted
-    - imageUrl
+    - imgUrl
     - comments
          - username
-         - profileImageUrl
+         - profileImgUrl
          - comment
     - selected `- this property will be used to add color to the memory that is currrently selected in the "Revive Memory" modal and to know which memory to revive once you click the "Revive" button.
+
+## Memory Interface
+```Java
+{  
+  username?: string;
+  profileUrl?: string;
+  imgUrl: string;
+  title: string;
+  description: string;
+  comments: [
+    {
+      username: string;
+      profileImgUrl: string;
+      comment: string;
+    },
+  ] | [];  
+  timePosted: string;
+  alive: boolean;
+}```
