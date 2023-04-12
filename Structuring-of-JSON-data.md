@@ -72,21 +72,44 @@ The returned JSON object should contain the following: (Note these properties fo
          - comment
     - selected `- this property will be used to add color to the memory that is currrently selected in the "Revive Memory" modal and to know which memory to revive once you click the "Revive" button.
 
-## Memory Interface
-```Java
+## IMemory
+```
 {  
-  username?: string;
-  profileUrl?: string;
+  userId: string;
+  username: string;
+  profileImgUrl?: string | null | undefined;
   imgUrl: string;
   title: string;
   description: string;
-  comments: [
-    {
-      username: string;
-      profileImgUrl: string;
-      comment: string;
-    },
-  ] | [];  
-  timePosted: string;
+  comments: IComment[] | [];
+  timePosted: Date;
   alive: boolean;
-}```
+  time: Date;
+}
+```
+## IComment
+```
+{
+  userId: string;
+  username: string;
+  profileImgUrl?: string | null | undefined;
+  comment: string;
+  created: Timestamp | null | undefined;
+}
+```
+## IUser
+```
+{
+  id: string;
+  time: Date | null | undefined;
+  email?: string | null | undefined;
+  username: string | null | undefined;
+  profileImgUrl?: string | null | undefined;
+  phoneNumber?: string | null | undefined; //not sure why this was included in the code
+  customClaims?: { [key: string]: any } | null | undefined; //not sure why this was included in the code
+  created: Timestamp | null | undefined;
+  memories: IMemory[] | [];
+  accountTime: Date | null | undefined;
+  friendList: IUser[] | [];
+}
+```
