@@ -75,32 +75,32 @@ The returned JSON object should contain the following: (Note these properties fo
 ## IMemory
 ```
 {  
-  userId: string;
-  username: string;
+  userId: string | null | undefined;
+  username: string | null | undefined;
   profileImgUrl?: string | null | undefined;
-  imgUrl: string;
-  title: string;
-  description: string;
-  comments: IComment[] | [];
-  timePosted: Date;
-  alive: boolean;
-  time: Date;
+  imgUrl: string | null | undefined;
+  title: string | null | undefined;
+  description: string | null | undefined;
+  comments: IComment[] | [] | null | undefined;
+  timePosted: Date | null | undefined;
+  alive: boolean | null | undefined;
+  time: Date | null | undefined;
 }
 ```
 ## IComment
 ```
 {
-  userId: string;
-  username: string;
+  userId: string | null | undefined;
+  username: string | null | undefined;
   profileImgUrl?: string | null | undefined;
-  comment: string;
+  comment: string | null | undefined;
   created: Timestamp | null | undefined;
 }
 ```
 ## IUser
 ```
 {
-  id: string;
+  id: string | null | undefined;
   time: Date | null | undefined;
   email?: string | null | undefined;
   username: string | null | undefined;
@@ -108,8 +108,8 @@ The returned JSON object should contain the following: (Note these properties fo
   phoneNumber?: string | null | undefined; //not sure why this was included in the code
   customClaims?: { [key: string]: any } | null | undefined; //not sure why this was included in the code
   created: Timestamp | null | undefined;
-  memories: IMemory[] | [];
+  memories: IMemory[] | [] | null | undefined;
   accountTime: Date | null | undefined;
-  friendList: IUser[] | [];
+  friendList: IUser[] | [] | null | undefined;
 }
 ```
