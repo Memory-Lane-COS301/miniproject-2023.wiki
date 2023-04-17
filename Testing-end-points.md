@@ -32,3 +32,4 @@ describe('A description for this main test suit', () => {
 # NB
 
 You can compare any values that are expected to be returned instead of the response as a whole
+A working case can be seen on commit #80
