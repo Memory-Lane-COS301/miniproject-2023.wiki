@@ -9,3 +9,11 @@ The linter will check the syntax and standard of your code (doesn't check if the
 **It will fail for not having an empty line at the end or whitespaces at the end of the line**\
 When committing to 'dev' there are files implemented which will automatically perform 'Prettier' on your code, which will remove any of the above issues.\
 However when pulling into dev these files won't be implemented and your code may fail due to the above issues. Therefore you will need to run prettier on your code before opening the pull request.
+## Unit Tests
+Currently all Front-end Unit Tests are being automatically compiled using NX in our CI-CD pipeline. These tests will automatically start compiling each time a developer pushes any local changes to a branch on the repository. We are using the JEST framework for all or unit tests in this project.
+## Builds
+There is a CI-CD workflow that automatically builds the "api" and "app" part of our project. Each time a developer pushes any local changes to a branch on the repository it will trigger the build workflow and validate that the application builds successfully. If that's not the case, the developer ca go and check the logs to see where the build failed.
+## Deployment
+Currently we are not doing automatic deployment because of firebase's security reasons. (Will change later)
+## Branch Rules
+--will add stuff in a bit
