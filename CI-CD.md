@@ -14,6 +14,6 @@ Currently all Front-end Unit Tests are being automatically compiled using NX in 
 ## Builds
 There is a CI-CD workflow that automatically builds the "api" and "app" part of our project. Each time a developer pushes any local changes to a branch on the repository it will trigger the build workflow and validate that the application builds successfully. If that's not the case, the developer ca go and check the logs to see where the build failed.
 ## Deployment
-Currently we are not doing automatic deployment because of firebase's security reasons. (Will change later)
+Currently we are not doing automatic deployment because of firebase's security reasons.
 ## Branch Rules
 When trying to pull a branch into another branch the checks are made with regards to the linter, unit tests and building. In practice these are all supposed to pass before the merge is made.
