@@ -16,4 +16,4 @@ There is a CI-CD workflow that automatically builds the "api" and "app" part of 
 ## Deployment
 Currently we are not doing automatic deployment because of firebase's security reasons. (Will change later)
 ## Branch Rules
---will add stuff in a bit
+When trying to pull a branch into another branch the checks are made with regards to the linter, unit tests and building. In practice these are all supposed to pass before the merge is made.
